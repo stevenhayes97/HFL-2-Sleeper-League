@@ -66,10 +66,10 @@
   "avatar": "34fc2461fd01659f8c7fb98bc9718acc",
   "company_id": null,
   "league_id": "1252803785844072448",
-  "sport": "nfl",
-  "season_type": "regular",
-  "season": "2025",
   "shard": 877,
+  "season": "2025",
+  "season_type": "regular",
+  "sport": "nfl",
   "scoring_settings": {
     "sack": 1.0,
     "fgm_40_49": 4.0,
@@ -117,6 +117,7 @@
   "last_message_id": "1312001362858381312",
   "last_author_avatar": null,
   "last_author_display_name": "sys",
+  "draft_id": "1252803785852469248",
   "last_author_id": "166666666666666666",
   "last_author_is_bot": true,
   "last_message_attachment": null,
@@ -124,11 +125,12 @@
   "last_message_time": 1767168010014,
   "last_pinned_message_id": null,
   "last_read_id": null,
-  "draft_id": "1252803785852469248",
   "previous_league_id": "1124716443586719744",
   "bracket_id": 1304406744390189056,
   "bracket_overrides_id": null,
   "group_id": null,
+  "loser_bracket_id": 1304406744394383362,
+  "loser_bracket_overrides_id": null,
   "roster_positions": [
     "QB",
     "RB",
@@ -146,7 +148,5 @@
     "BN",
     "BN"
   ],
-  "loser_bracket_id": 1304406744394383362,
-  "loser_bracket_overrides_id": null,
   "total_rosters": 12
 }
