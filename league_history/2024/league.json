@@ -61,11 +61,6 @@
   "avatar": "34fc2461fd01659f8c7fb98bc9718acc",
   "company_id": null,
   "league_id": "1124716443586719744",
-  "last_message_id": "1228820357671038976",
-  "sport": "nfl",
-  "season_type": "regular",
-  "season": "2024",
-  "shard": 797,
   "scoring_settings": {
     "sack": 1.0,
     "fgm_40_49": 4.0,
@@ -110,6 +105,11 @@
     "pts_allow_7_13": 4.0,
     "st_ff": 1.0
   },
+  "season": "2024",
+  "season_type": "regular",
+  "shard": 797,
+  "sport": "nfl",
+  "last_message_id": "1228820357671038976",
   "draft_id": "1124716443586719745",
   "last_author_avatar": "493701265064aaaabcd9c9e5406102cb",
   "last_author_display_name": "ThePatchster",
